@@ -1,1 +1,6 @@
-Welcome to the itbaima-robot-starter wiki!
+## 快速上手
+
+我们不仅为Starter整合了对应Mirai的快速配置，还提供了诸多工具方法用于机器人的日常管理，请按照以下步骤进行配置。
+
+* 安装与使用
+* 账号登录
