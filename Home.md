@@ -1,6 +1,6 @@
 ## 快速上手
 
-我们不仅为Starter整合了对应Mirai的快速配置，还提供了诸多工具方法用于机器人的日常管理，首先请按照以下步骤进行配置。
+我们不仅为Starter整合了对应Mirai的快速配置，还提供了诸多工具方法用于机器人的日常管理，在开始编写项目之前，请按照以下步骤进行机器人的配置。
 
 1. [依赖安装](https://github.com/itbaima-study/itbaima-robot-starter/wiki/%E4%BE%9D%E8%B5%96%E5%AE%89%E8%A3%85)
 2. [执行登录操作](https://github.com/itbaima-study/itbaima-robot-starter/wiki/%E6%89%A7%E8%A1%8C%E7%99%BB%E5%BD%95%E6%93%8D%E4%BD%9C)
